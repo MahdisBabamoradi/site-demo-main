@@ -1,0 +1,30 @@
+@use '../base' as *;
+
+.contact {
+    text-align: center;
+    padding: 40px 10px;
+    background: rgb(243, 164, 105, 0.5);
+    margin-top: 20px;
+
+    form {
+        max-width: 400px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+footer {
+    background: #7a7a7a;
+    color: whitesmoke;
+    text-align: center;
+    padding: 16px;
+}
+
+.input,
+.textarea {
+    padding: 10px;
+    border-radius: 5px;
+}

@@ -1,0 +1,93 @@
+@use '../base' as *;
+ .features {
+        background: rgb(121, 152, 144);
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        padding: 40px 10px;
+    }
+
+    .feature {
+        flex: 1;
+        min-width: 200px;
+        text-align: center;
+        margin: 10px;
+    }
+
+    .containers {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        padding: 40px 10px;
+    }
+
+    .img {
+        max-width: 400px;
+        border-radius: 10px;
+    }
+
+    .team {
+        background: rgb(255, 232, 186);
+        text-align: center;
+        padding: 40px 10px;
+    }
+
+    /* .containers{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    } */
+    .gallery {
+        text-align: center;
+        padding: 40px 10px;
+        background: rgb(106, 134, 131);
+        margin-top: 20px;
+    }
+
+    .grid {
+        gap: 10px;
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        padding: 40px 10px;
+        background: rgb(106, 134, 131);
+
+
+    }
+
+    .imgs {
+        width: 100%;
+        border-radius: 8px;
+        max-width: 400px;
+
+    }
+
+    .pricing {
+        background: rgb(81, 114, 116);
+        text-align: center;
+        padding: 40px 10px;
+        margin-top: 20px;
+    }
+
+    .contain {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+
+    }
+
+    .plan {
+        background: rgba(248, 236, 216, 0.956);
+        border-radius: 10px;
+        padding: 20px;
+        /* width: 220px; */
+
+    }
